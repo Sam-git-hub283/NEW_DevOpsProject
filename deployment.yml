@@ -16,5 +16,5 @@ spec:
         app: tomcat
     spec:
       containers:
-      - image: public.ecr.aws/y5h2u1j4/mindtree:latest
-        name: mindtree
+      - image: public.ecr.aws/f2x9p4d3/devopsecr:latest
+        name: devopsecr
